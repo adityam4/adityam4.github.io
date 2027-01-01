@@ -217,7 +217,6 @@
       box-shadow: 0 0 0 7px rgba(255,255,255,.08), 0 16px 38px rgba(35,12,7,.30);
     }
     .portrait-initials { font-size: clamp(2.9rem, 6vw, 5rem); font-weight: 800; color: #ffe4d5; letter-spacing: -.07em; }
-    .portrait-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
     .hero-side .hero-metrics { align-self: stretch; width: 100%; padding: 15px 18px; }
     .hero-side .metric { min-height: 75px; padding-top: 11px; padding-bottom: 11px; }
     .hero-side .metric strong { font-size: clamp(1.5rem, 2.5vw, 2rem); }
@@ -396,7 +395,7 @@
       <div class="hero-body">
         <div class="intro reveal from-left">
           <h2>QA Automation Engineer</h2>
-          <p>I test web applications, APIs, data and AI systems, with a focus on reliable automation, clear defect analysis and maintainable test frameworks. I am also pursuing a PhD in Information Technology with a focus on Artificial Intelligence.</p>
+          <p>I test web applications, APIs, databases and AI systems, with a focus on reliable automation, clear defect analysis and maintainable test frameworks.</p>
           <div class="buttons">
             <a class="button primary" href="#projects">View automation project <span aria-hidden="true">↓</span></a>
             <a class="button secondary" href="https://github.com/adityam4">GitHub profile <span aria-hidden="true">↗</span></a>
@@ -406,9 +405,6 @@
         <div class="hero-side reveal from-right">
           <div class="portrait-frame">
             <span class="portrait-initials" aria-hidden="true">AM</span>
-            <img class="portrait-photo" src="profile.jpg" alt="Aditya Marchaya" hidden
-                 onload="this.hidden=false; this.previousElementSibling.hidden=true;"
-                 onerror="this.hidden=true; this.previousElementSibling.hidden=false;">
           </div>
           <aside class="hero-metrics" aria-label="Portfolio at a glance">
           <div class="small-title">At a glance <span>CI / Passed</span></div>
@@ -473,12 +469,12 @@
       <div class="wrap skills-static">
         <div class="section-top reveal"><div><div class="eyebrow">Technical toolkit</div><h2>Testing skills</h2></div></div>
         <div class="skills">
-          <article class="skill reveal from-left"><span class="number">01 /</span><h3>Web automation</h3><p>Selenium WebDriver, Java, Playwright, JavaScript, TestNG, Maven, Page Object Model</p></article>
-          <article class="skill reveal from-right"><span class="number">02 /</span><h3>API testing</h3><p>REST Assured, Postman, Playwright API testing, Chrome DevTools</p></article>
-          <article class="skill reveal from-right"><span class="number">03 /</span><h3>Database &amp; data warehouse</h3><p>SQL, HiveQL, Apache Hive, Hue</p></article>
-          <article class="skill reveal from-left"><span class="number">04 /</span><h3>CI/CD &amp; reporting</h3><p>Jenkins, Git, GitHub, GitHub Actions, Allure, TestNG reports</p></article>
-          <article class="skill reveal from-left"><span class="number">05 /</span><h3>AI &amp; chatbot testing</h3><p>LLM testing, RAG testing, agentic AI testing, response validation</p></article>
-          <article class="skill reveal from-right"><span class="number">06 /</span><h3>Quality engineering</h3><p>AEM, Applitools, Apache JMeter, Jira, QMetry, Wrike, Agile</p></article>
+          <article class="skill reveal from-left"><span class="number">01 /</span><h3>Web Automation</h3><p>Selenium WebDriver, Java, Playwright, JavaScript, TestNG, POM</p></article>
+          <article class="skill reveal from-right"><span class="number">02 /</span><h3>API Testing</h3><p>REST Assured, Postman, Playwright API Testing, Chrome DevTools, Python Requests, JSON Validation</p></article>
+          <article class="skill reveal from-right"><span class="number">03 /</span><h3>Database Testing</h3><p>SQL, HiveQL, Apache Hive, Hue, ETL Testing, Data Validation</p></article>
+          <article class="skill reveal from-left"><span class="number">04 /</span><h3>AI Testing</h3><p>LLM Testing, RAG Testing, Agentic AI Testing, Response Validation, Python, Pytest</p></article>
+          <article class="skill reveal from-left"><span class="number">05 /</span><h3>CI/CD &amp; Reporting</h3><p>Jenkins, Git, GitHub, GitHub Actions, Allure Reports, TestNG Reports</p></article>
+          <article class="skill reveal from-right"><span class="number">06 /</span><h3>Quality Engineering</h3><p>Adobe Experience Manager (AEM), Applitools, Apache JMeter, Jira, QMetry, Wrike</p></article>
         </div>
       </div>
       <div class="skill-pin" id="skillPin" hidden>
@@ -493,8 +489,8 @@
           <div class="skill-showcase">
             <div class="skill-stage-intro">
               <div class="stage-kicker" id="stageKicker">Category 01</div>
-              <h3 id="stageHeading">Web automation</h3>
-              <p class="stage-hint">Scroll to reveal the tools. Continue to the next category.</p>
+              <h3 id="stageHeading">Web Automation</h3>
+              <p class="stage-hint" id="stageHint">Scroll to reveal the tools. Continue to the next category.</p>
             </div>
             <div class="stage-tools" id="stageTools" aria-label="Tools in this category"></div>
           </div>
@@ -511,7 +507,7 @@
       <div class="wrap">
         <div class="section-top reveal"><div><div class="eyebrow">Professional background</div><h2>Experience</h2></div></div>
         <div class="timeline">
-          <article class="experience reveal"><div><h3>Sony PlayStation project</h3><div class="dates">Jul 2025 – Present</div></div><div><div class="role">QA Automation Engineer</div><p>Automated web workflows and validated AEM Cloud migration, performed API and visual testing, and tested LLM, RAG and agentic AI chatbot interactions.</p></div></article>
+          <article class="experience reveal"><div><h3>Sony PlayStation</h3><div class="dates">Jul 2025 – Present</div></div><div><div class="role">QA Automation Engineer</div><p>Automated web and API testing using Playwright and JavaScript, validated AEM Cloud migration, and developed Python-based evaluation scripts for LLM, RAG and Agentic AI systems.</p></div></article>
           <article class="experience reveal"><div><h3>Bank of America</h3><div class="dates">Jan 2023 – Jun 2025</div></div><div><div class="role">QA Engineer</div><p>Tested banking applications using Selenium and Java, REST APIs, SQL and data warehouse validation across financial workflows.</p></div></article>
           <article class="experience reveal"><div><h3>HP</h3><div class="dates">Mar 2020 – Apr 2021</div></div><div><div class="role">Test Engineer</div><p>Performed functional, regression, smoke and integration testing of web applications, with a focus on test scenarios, test data and defect identification.</p></div></article>
         </div>
@@ -615,7 +611,7 @@
         button.setAttribute('aria-label', group.title);
         button.addEventListener('click', () => {
           if (!enabled) return;
-          window.scrollTo({ top: window.scrollY + section.getBoundingClientRect().top - header.offsetHeight + group.start + intro + step * group.tools.length / 2, behavior: 'smooth' });
+          window.scrollTo({ top: window.scrollY + section.getBoundingClientRect().top - header.offsetHeight + group.start + intro + step * group.tools.length, behavior: 'smooth' });
         });
         stageNav.appendChild(button);
         return button;
@@ -640,6 +636,9 @@
           pin.dataset.stage = String(index + 1);
           currentCount = -1;
           stageHeading.textContent = group.title;
+          document.getElementById('stageHint').textContent = index === groups.length - 1
+            ? 'Scroll to reveal the tools. Continue to experience.'
+            : 'Scroll to reveal the tools. Continue to the next category.';
           stageKicker.textContent = 'Category ' + String(index + 1).padStart(2,'0');
           stageCount.textContent = String(index + 1).padStart(2,'0') + ' / ' + String(groups.length).padStart(2,'0');
           buttons.forEach((button, i) => button.setAttribute('aria-current', String(i === index)));
